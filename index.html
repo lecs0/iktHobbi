@@ -6,18 +6,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore IMSA, WEC and WRC on Paddock.">
   <title>Paddock | Choose your series</title>
-  <link rel="stylesheet" href="src/css/imsa.css">
+  <link rel="stylesheet" href="src/css/vendor/bootstrap-utilities.min.css">
+  <link rel="stylesheet" href="src/css/base.css">
   <link rel="stylesheet" href="src/css/index.css">
 </head>
 
-<body class="home-page">
+<body class="overflow-x-hidden">
   <header class="topbar">
     <a class="brand" href="index.html"><span class="brand-mark">P</span> PADDOCK</a>
 
   </header>
 
   <main class="shell home-shell">
-    <section class="home-intro" aria-labelledby="home-title">
+    <section class="home-intro d-flex" aria-labelledby="home-title">
       <div>
         <h1 id="home-title">Pick your<br><span>paddock<span class="accent">.</span></span></h1>
         <p class="home-copy">From endurance classics to rally stages. Choose a championship and get closer to the
@@ -27,11 +28,7 @@
     </section>
 
     <section class="series-section" aria-labelledby="series-heading">
-      <div class="series-heading">
-        <div>
-          <h2 id="series-heading">Choose your series</h2>
-        </div><span class="section-note"></span>
-      </div>
+      <h2 class="series-heading" id="series-heading">Choose your series</h2>
       <div class="series-grid">
         <a class="series-card card-imsa" href="src/imsa.html">
           <div class="card-content">
@@ -58,7 +55,7 @@
     </section>
     
   </main>
-  <footer class="footer" style="margin-top: 3rem;">
+  <footer class="footer mt-5">
     <div>
       <p class="home-title">© 2026 Paddock. All rights reserved.</p>
     </div>

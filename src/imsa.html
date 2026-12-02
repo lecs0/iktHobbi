@@ -5,17 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>IMSA Standings | Paddock</title>
+    <link rel="stylesheet" href="css/vendor/bootstrap-utilities.min.css">
+    <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/imsa.css">
     <script src="js/imsa_weathertech_2026.js" defer></script>
     <script src="js/imsa.js" defer></script>
 </head>
 
-<body>
+<body class="imsa-page">
 
     <header class="topbar imsa-topbar">
         <a class="brand" href="imsa.html"><span class="brand-mark">P</span> PADDOCK <span
                 class="brand-sub">/ IMSA</span></a>
-        <nav class="imsa-nav" aria-label="On this page">
+        <nav class="imsa-nav d-flex flex-wrap gap-2" aria-label="On this page">
             <a href="#overview">Overview</a>
             <a href="#watch-heading">YouTube</a>
             <a href="#circuits-heading">Circuits</a>
@@ -24,11 +26,11 @@
     </header>
     <main class="shell">
 
-        <a class="back-link container-fluid" href="../index.html" style="margin-top:30px">← &nbsp; BACK TO THE
+        <a class="back-link" href="../index.html">← &nbsp; BACK TO THE
             HOMEPAGE</a>
 
 
-        <section class="page-intro" style="margin-top: -100px; margin-bottom: 30px;">
+        <section class="page-intro imsa-overview">
             
             <div class="imsa-explainer">
                 
@@ -120,7 +122,7 @@
                     <h2 id="standings-heading">Full season standings</h2>
                 </div><span class="section-note">SELECT A TEAM TO EXPLORE <span aria-hidden="true">↗</span></span>
             </div>
-            <nav id="class-nav" class="class-nav" aria-label="Jump to class"></nav>
+            <nav id="class-nav" class="class-nav d-flex flex-wrap gap-2" aria-label="Jump to class"></nav>
             <div id="standings"></div>
             <p class="footnote">Standings are a snapshot, not live data. Driver lineups may vary by race.</p>
 
@@ -128,7 +130,7 @@
 
 
     </main>
-      <footer class="footer" style="margin-top: 3rem;">
+      <footer class="footer mt-5">
     <div>
       <p class="home-title">© 2026 Paddock. All rights reserved.</p>
     </div>

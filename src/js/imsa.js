@@ -16,7 +16,7 @@ for (const [className, entries] of Object.entries(imsaTeams.classes)) {
   section.className = 'class-section';
   section.innerHTML = `
     <div class="class-heading"><h3>${escapeHtml(className)}</h3><span>${entries.length} ENTRIES</span></div>
-    <div class="table-wrap"><table><thead><tr><th>POS</th><th>TEAM / CAR</th><th>MANUFACTURER</th><th>DRIVERS</th><th>POINTS</th><th>GAP</th><th><span class="sr-only">Team page</span></th></tr></thead><tbody></tbody></table></div>`;
+    <div class="overflow-x-auto"><table><thead><tr><th>POS</th><th>TEAM / CAR</th><th>MANUFACTURER</th><th>DRIVERS</th><th>POINTS</th><th>GAP</th><th><span class="sr-only">Team page</span></th></tr></thead><tbody></tbody></table></div>`;
   const body = section.querySelector('tbody');
   const sortedEntries = [...entries].sort((a, b) => (a.standings?.position ?? Infinity) - (b.standings?.position ?? Infinity));
   for (const entry of sortedEntries) {
