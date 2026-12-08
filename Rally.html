@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111312">
+    <link rel="stylesheet" href="Rally.css">
+    <title>WRC Rally | A raliversenyzés világa</title>
+</head>
+<body>
+    <!-- Nyitófejléc és háttérvideó -->
+    <header class="hero-header">
+        <video class="header-video" autoplay loop muted playsinline preload="metadata" aria-hidden="true">
+            <source src="assets/rally-header.mp4" type="video/mp4">
+            A böngésződ nem támogatja a HTML5 videókat.
+        </video>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="header-content">
+            <p class="eyebrow">Pure Adrenalin</p>
+            <h1>A WRC Rally<span>.</span></h1>
+            <p class="hero-copy">Ahol minden kanyar új történetet ír.</p>
+        </div>
+
+    </header>
+
+    <main>
+        <!-- Képgaléria -->
+        <section class="gallery-section" id="galeria">
+            <div class="section-heading">
+                <p class="eyebrow">Pillanatok a pályáról</p>
+                <h2>Rally galéria</h2>
+                <p class="section-intro">Gépek, legendák és poros kanyarok — minden képhez egy helykitöltő leírás, amit később átírhatsz.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <article class="photo-card photo-card--portrait photo-card--contain">
+                    <img src="assets/ModernRallyCars.jfif" alt="Modern rallyautók a versenypályán" loading="lazy">
+                    <div class="photo-caption">
+                        <span class="photo-number">01 / PÁLYA</span>
+                        <h3>Modern gépek</h3>
+                        <p>Egy rövid, hangulatos leírás a verseny lendületéről és a pálya kihívásairól.</p>
+                    </div>
+                </article>
+                <a href="Audi.html" class="gallery-link">
+                    <article class="photo-card photo-card--landscape photo-card--contain">
+                        <img src="assets/AudiQuattro.webp" alt="Klasszikus Audi Quattro rallyautó" loading="lazy">
+                        <div class="photo-caption">
+                            <span class="photo-number">02 / LEGENDA</span>
+                            <h3>Régi idők bajnoka</h3>
+                            <p>Egy kis nosztalgia, négy kerék és rengeteg emlékezetes kilométer.</p> 
+                        </div>
+                    </article>
+                </a>
+                <article class="photo-card">
+                    <img src="assets/PorscheSafari928.jpg" alt="Porsche Safari 928 rallyautó" loading="lazy">
+                    <div class="photo-caption">
+                        <span class="photo-number">03 / AKCIÓ</span>
+                        <h3>Porsche Safari 928</h3>
+                        <p>Amikor a pilóta és az autó tökéletes összhangban dolgozik.</p>
+                    </div>
+                </article>
+
+                <a href="Subaru.html" class="gallery-link" >
+                    <article class="photo-card photo-card--wide photo-card--offset">
+                        <img src="assets/SubaruImpreza.jpg" alt="Subaru Impreza rallyautó" loading="lazy">
+                        <div class="photo-caption">
+                            <span class="photo-number">04 / IKON</span>
+                            <h3>Subaru Impreza</h3>
+                            <p>Egy ikonikus forma, amelyet messziről fel lehet ismerni az erdőben is.</p>
+                        </div>
+                    </article>
+                </a>
+                <article class="photo-card">
+                    <img src="assets/porsche-911-Dakar-18.jpg" alt="Porsche 911 Dakar versenyautó" loading="lazy">
+                    <div class="photo-caption">
+                        <span class="photo-number">05 / EGYÉNISÉG</span>
+                        <h3>Porsche 911 Dakar</h3>
+                        <p>Merész külső, feltűnő részletek és egy igazán különleges versenyhangulat.</p>
+                    </div>
+                </article>
+
+                <article class="photo-card photo-card--tall">
+                    <img src="assets/map.jpg" alt="Audi Quattro egy erdei úton" loading="lazy">
+                    <div class="photo-caption">
+                        <span class="photo-number">06 / KLASSZIKUS</span>
+                        <h3>Veszélyes szakaszok</h3>
+                        <p>A szakaszok ahol a kanyar után nem tudod mi vár.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Kiemelt autó és leírás -->
+            <section class="featured-car" aria-labelledby="featured-title">
+                <div class="featured-image">
+                    <img src="assets/RallyCar.jfif" alt="A szétszedett rallyautó részletei" loading="lazy">
+                    <span class="image-label">MŰHELYTITKOK</span>
+                </div>
+                <div class="featured-copy">
+                    <p class="eyebrow">A galéria végén</p>
+                    <h2 id="featured-title">Darabokra szedve</h2>
+                    <p>Egy versenyautó minden eleme egy célt szolgál: gyorsabban és megbízhatóbban célba érni.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Lábléc -->
+    <footer class="site-footer">
+        <p>WRC Rally <span>•</span> A sebesség szerelmeseinek</p>
+    </footer>
+</body>
+</html>
