@@ -7,19 +7,21 @@
     <title>24 Hours of Le Mans 2026 | Paddock</title>
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/le-mans-2026.css">
-    <script type="module" src="js/le-mans-2026.js"></script>
+    <script type="module" src="../js/le-mans-2026.js"></script>
 </head>
 <body class="lemans-page">
     <header class="topbar">
-        <a class="brand" href="../index.html"><span class="brand-mark">P</span> PADDOCK <span class="brand-sub">/ LE MANS</span></a>
+        <a class="brand" href="/index.html"><span class="brand-mark">P</span> PADDOCK <span class="brand-sub">/ LE MANS</span></a>
         <nav class="lm-nav" aria-label="Le Mans page navigation">
             <a href="#event">Event</a>
+            <a href="#watch-heading">YouTube</a>
+            <a href="#circuit-heading">Circuit</a>
             <a href="#entry-list">Entries</a>
             <a href="#official-sources">Official sources</a>
         </nav>
     </header>
     <main class="shell lm-shell">
-        <a class="back-link lm-back" href="../index.html">← &nbsp; BACK TO PADDOCK</a>
+        <a class="back-link lm-back" href="../../index.html">← &nbsp; BACK TO PADDOCK</a>
 
         <section class="lm-hero" id="event" aria-labelledby="event-title">
             <div class="lm-hero-copy">
@@ -33,13 +35,65 @@
                 <i>LE MANS · 2026</i>
             </div>
         </section>
-
+        <section class="lm-overview" aria-labelledby="overview-heading">
+            <div class="lm-overview-copy">
+                <p class="lm-kicker">A RACE LIKE NO OTHER</p>
+                <h2 id="overview-heading">Twenty-four hours. One finish line<span class="accent">.</span></h2>
+                <p>The 24 Hours of Le Mans is the centrepiece of the World Endurance Championship. Teams race through a full day and night, sharing driving duties and balancing outright pace with reliability.</p>
+                <p>Hypercar, LMP2 and LMGT3 entries compete on the same circuit. Each class has its own contest, while traffic, pit strategy and changing conditions make every stint part of the bigger picture.</p>
+            </div>
+        </section>
+        <section class="lm-watch-section" aria-labelledby="watch-heading">
+            <div class="lm-section-heading">
+                <div>
+                    <p class="lm-kicker">RELIVE THE RACE</p>
+                    <h2 id="watch-heading">Le Mans on YouTube<span class="accent">.</span></h2>
+                </div>
+            </div>
+            <div class="lm-watch-links">
+                <a class="lm-channel-card" href="https://www.youtube.com/c/24heuresdumans" target="_blank" rel="noopener noreferrer">
+                    <div class="lm-channel-cover">
+                        <img src="https://img.youtube.com/vi/YW8xcqwmrEI/hqdefault.jpg" alt="" loading="lazy">
+                        <span>OFFICIAL 24 HOURS OF LE MANS CHANNEL</span>
+                    </div>
+                    <div class="lm-channel-details">
+                        <span class="lm-channel-text">
+                            <strong>24 Heures du Mans</strong>
+                            <small>Official YouTube channel</small>
+                            <span>Race highlights, onboards and stories from Le Mans.</span>
+                        </span>
+                        <span class="lm-channel-button">VISIT CHANNEL ↗</span>
+                    </div>
+                </a>
+                <div class="lm-watch-video">
+                    <iframe src="https://www.youtube.com/embed/YW8xcqwmrEI" title="2026 24 Hours of Le Mans race highlights" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <a class="lm-watch-fallback" href="https://www.youtube.com/watch?v=YW8xcqwmrEI" target="_blank" rel="noopener noreferrer">Watch the 2026 race highlights on YouTube ↗</a>
+                </div>
+            </div>
+        </section>
+        <section class="lm-circuit-section" aria-labelledby="circuit-heading">
+            <div class="lm-section-heading">
+                <div>
+                    <p class="lm-kicker">THE STAGE</p>
+                    <h2 id="circuit-heading">Circuit de la Sarthe<span class="accent">.</span></h2>
+                </div>
+                <span class="lm-entry-count">LE MANS, FRANCE</span>
+            </div>
+            <div class="lm-circuit-card">
+                <div class="lm-circuit-map">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Circuit_de_la_Sarthe_track_map.svg" alt="Circuit de la Sarthe track map" loading="lazy">
+                </div>
+                <div class="lm-circuit-copy">
+                    <p>The 24 Hours of Le Mans takes place on the Circuit de la Sarthe, a blend of permanent race track and public roads. Its long straights and technical sections demand both top speed and precision over a full day of racing.</p>
+                    <a href="https://commons.wikimedia.org/wiki/File:Circuit_de_la_Sarthe_track_map.svg" target="_blank" rel="noopener noreferrer">Circuit map via Wikimedia Commons ↗</a>
+                </div>
+            </div>
+        </section>
         <nav class="lm-view-tabs" aria-label="Le Mans data views">
             <button type="button" class="lm-view-tab is-active" data-view="entries" aria-pressed="true">Entry list <span>62</span></button>
             <button type="button" class="lm-view-tab" data-view="results" aria-pressed="false">Race results</button>
             <button type="button" class="lm-view-tab" data-view="points" aria-pressed="false">WEC points</button>
         </nav>
-
         <section class="lm-view" data-panel="entries" id="entry-list" aria-labelledby="entry-heading">
             <div class="lm-section-heading">
                 <div>
@@ -48,7 +102,6 @@
                 </div>
                 <p class="lm-entry-count" id="entry-count" aria-live="polite"></p>
             </div>
-
             <div class="lm-controls">
                 <div class="lm-class-filters" role="group" aria-label="Filter entries by class">
                     <button type="button" class="lm-filter is-active" data-class="ALL" aria-pressed="true">All <span>62</span></button>
@@ -64,7 +117,6 @@
             </div>
             <div class="lm-entry-grid" id="entries" aria-live="polite"></div>
         </section>
-
         <section class="lm-view" data-panel="results" hidden aria-labelledby="results-heading">
             <div class="lm-section-heading">
                 <div>
@@ -92,7 +144,6 @@
             </div>
             <p class="lm-footnote">A dash indicates a position or time not recorded for a retired entry. Class filter applies to this view too.</p>
         </section>
-
         <section class="lm-view" data-panel="points" hidden aria-labelledby="points-heading">
             <div class="lm-section-heading">
                 <div>
@@ -113,7 +164,6 @@
             <div class="lm-source-links" id="source-links"></div>
         </section>
     </main>
-
     <footer class="footer lm-footer">
         <span>PADDOCK <span class="accent">/</span> 24 HOURS OF LE MANS</span>
         <span>2026 · LA SARTHE</span>
